@@ -25,21 +25,15 @@ var contact1 = "me";
 
  var youtubeIDList = [ 
 
-"NEW - xWuy7yQgoxg" , 
-"NEW - QOLzURdopV4" , 
-"NEW - oq-13UXCsOk" , 
-"NEW - oq-13UXCsOk" , 
-"NEW - oq-13UXCsOk" , 
-"NEW - -0UrQXWj-m8" , 
-"NEW - -0UrQXWj-m8" , 
-"NEW - NEKHOzrasdg" , 
-"NEW - 92aGhx3l5TA" , 
-"NEW - 92aGhx3l5TA" , 
-"NEW - tL3Rj-1OmRA" , 
-"NEW - CAo6UaKBYwI" , 
-"NEW - U99X10Y4SX8" , 
-"NEW - Pd5HdKwDSY0" , 
-"NEW - mC6pUlcDq6Q" , 
+"NEW - jWhgeAW0wLs" , 
+"NEW - DG_4foWpcvE" , 
+"NEW - 5Ra1DEd1ueA" , 
+"NEW - bERUjrIQ6fw" , 
+"NEW - qx8ADd8UeKA" , 
+"NEW - uOmESUrhsDk" , 
+"NEW - rm0MlDK1Vro" , 
+"NEW - f8gRSDR5c1k" , 
+"NEW - rm0MlDK1Vro" , 
 
 "Dennis - zr-vdYUWXd0" 
 
@@ -192,7 +186,7 @@ REMOVE 1ST COMMA */
 , [ "Jerry Lee Lewis","23sl0uo9so0","Jerry Lee Lewis - Great Balls Of Fire! - 1957","Cruisin FM with Good Time Oldies","https://i.ytimg.com/vi/23sl0uo9so0/hqdefault.jpg","https://www.youtube.com/watch?v=23sl0uo9so0","jmTime","1","Favorite","Jerry_Lee_Lewis","","","","","","Daily - Sun" ] 
 , [ "John Legend","ngq5Aw0Q6rQ","John Legend - All of Me - Lyrics -","Taj Tracks","https://i.ytimg.com/vi/ngq5Aw0Q6rQ/hqdefault.jpg","https://www.youtube.com/watch?v=ngq5Aw0Q6rQ","jmTime","1","Favorite","","","","LYRICS","","","" ] 
 , [ "Johnny Rivers","4YP4b51l_Rw","Johnny Rivers - Pneumonia and the Boogie Woogie - 1973 -","Johnny Rivers - Rockin","https://img.youtube.com/vi/4YP4b51l_Rw/0.jpg","https://www.youtube.com/watch?v=4YP4b51l_Rw","jmTime","1","Favorite","","","","","","GOOD","" ] 
-, [ "Johnny Rivers","03o-6To7xMQ","Johnny Rivers - Rockin Pneumonia The Boogie Woogie Flu - Huey - Piano Smith 1957","60s70sBest","https://i.ytimg.com/vi/03o-6To7xMQ/hqdefault.jpg","https://www.youtube.com/watch?v=03o-6To7xMQ","jmTime","1","Favorite","","","","","","GOOD","" ] 
+, [ "Johnny Rivers","03o-6To7xMQ","Johnny Rivers - Rockin Pneumonia The Boogie Woogie Flu - Huey - Piano Smith 1957 - jmCords C C7 C C7 C G7 G C7 C 3x - G7 G C C7 C G7 C C7 C C7 C G7 G C C7 C","60s70sBest","https://i.ytimg.com/vi/03o-6To7xMQ/hqdefault.jpg","https://www.youtube.com/watch?v=03o-6To7xMQ","jmTime","1","Favorite","Today","Dec","","","","GOOD","" ] 
 , [ "KC Sunshine","LHEsE9yN2CY","KC Sunshine - Band - Get Down Tonight - HQ with lyrics","disc070s","https://i.ytimg.com/vi/LHEsE9yN2CY/hqdefault.jpg","https://www.youtube.com/watch?v=LHEsE9yN2CY","jmTime","1","Favorite","KC_Sunshine","","","","LYRICS","","" ] 
 , [ "KC Sunshine","BXIBEW5MLuU","KC Sunshine - Get Down Tonight","KC n Sunshine Band - Topic","https://i.ytimg.com/vi/BXIBEW5MLuU/hqdefault.jpg","https://www.youtube.com/watch?v=BXIBEW5MLuU","jmTime","1","Favorite","KC_Sunshine","","","","","","" ] 
 , [ "Lynyrd Skynyrd","ePUK6iPGWJA","Lynyrd Skynyrd - Dont Ask Me No Questions - Live -","O.A.R. - Topic","https://i.ytimg.com/vi/ePUK6iPGWJA/hqdefault.jpg","https://www.youtube.com/watch?v=ePUK6iPGWJA","jmTime","1","Favorite","","","","LYRICS","","","" ] 
@@ -289,13 +283,13 @@ REMOVE 1ST COMMA */
 , [ "Simon Garfunkel","jaG3MMnEF2Y","Simon Garfunkel - Hazy Shade Of Winter - Lyrics -","Young Pilgrim Music","https://i.ytimg.com/vi/jaG3MMnEF2Y/hqdefault.jpg","https://www.youtube.com/watch?v=jaG3MMnEF2Y","jmTime","1","Favorite","","","","LYRICS","","","" ] 
 , [ "Sinatra","GM1kzbAgo_E","Sinatra - These Boots Are Made For Walkin - Official","Nancy Sinatra","https://i.ytimg.com/vi/GM1kzbAgo_E/hqdefault.jpg","https://www.youtube.com/watch?v=GM1kzbAgo_E","jmTime","1","Favorite","Sinatra","","","","","","" ] 
 , [ "Skifs","7q0UTFq-o-o","Skifs - Hooked On A Feeling","Bjrn Skifs - Topic","https://i.ytimg.com/vi/7q0UTFq-o-o/hqdefault.jpg","https://www.youtube.com/watch?v=7q0UTFq-o-o","jmTime","1","Favorite","Skifs","","","","","","" ] 
-, [ "Stealers","ofs_GyQXJ9k","Stealers Wheel ~ Stuck In Middle With You 1972","TheOldrecordclub","https://i.ytimg.com/vi/ofs_GyQXJ9k/hqdefault.jpg","https://www.youtube.com/watch?v=ofs_GyQXJ9k","jmTime","1","","","","Good","","","","" ] 
-, [ "Stealers","8StG4fFWHqg","Stealers Wheels - Stuck In Middle With You - Offical Lyics","doubleSentertainment","https://i.ytimg.com/vi/8StG4fFWHqg/hqdefault.jpg","https://www.youtube.com/watch?v=8StG4fFWHqg","jmTime","1","","","","Good","","","","" ] 
-, [ "Stealers","g-LNgbNGGu4","Stuck In Middle With You","Stealers Wheel - Topic","https://i.ytimg.com/vi/g-LNgbNGGu4/hqdefault.jpg","https://www.youtube.com/watch?v=g-LNgbNGGu4","jmTime","1","","","","Good","","","","" ] 
+, [ "Stealers","ofs_GyQXJ9k","Stealers Wheel ~ Stuck In Middle With You 1972","TheOldrecordclub","https://i.ytimg.com/vi/ofs_GyQXJ9k/hqdefault.jpg","https://www.youtube.com/watch?v=ofs_GyQXJ9k","jmTime","1","","","","Good","Dec","","","" ] 
+, [ "Stealers","8StG4fFWHqg","Stealers Wheels - Stuck In Middle With You - Offical Lyics","doubleSentertainment","https://i.ytimg.com/vi/8StG4fFWHqg/hqdefault.jpg","https://www.youtube.com/watch?v=8StG4fFWHqg","jmTime","1","","","Dec","Good","","","","" ] 
+, [ "Stealers","g-LNgbNGGu4","Stuck In Middle With You","Stealers Wheel - Topic","https://i.ytimg.com/vi/g-LNgbNGGu4/hqdefault.jpg","https://www.youtube.com/watch?v=g-LNgbNGGu4","jmTime","1","","","","Good","Dec","","","" ] 
 , [ "Stealers","qeTEU4wKtZ4","Stuck In the Middle With You - Stealers Wheel - Lyrics","Megan Smith","https://i.ytimg.com/vi/qeTEU4wKtZ4/hqdefault.jpg","https://www.youtube.com/watch?v=qeTEU4wKtZ4","jmTime","1","","","","Good","","","","" ] 
 , [ "Steve Miller","JHa1hiFYbFQ","Steve Miller - Jet Airliner","Steve Miller Band - Topic","https://i.ytimg.com/vi/JHa1hiFYbFQ/hqdefault.jpg","https://www.youtube.com/watch?v=JHa1hiFYbFQ","jmTime","1","Favorite","Miller","","","","","","" ] 
 , [ "Stones","nrIPxlFzDi0","Stones - I Cant Get No - Satisfaction - Official Lyric Video -","Abkco","https://i.ytimg.com/vi/nrIPxlFzDi0/hqdefault.jpg","https://www.youtube.com/watch?v=nrIPxlFzDi0","jmTime","1","Favorite","","","","LYRICS","","","" ] 
-, [ "Stones","G3dFpQzu54w","Stones - Jumpin Jack Flash - Official Lyric Video","Abkco","https://i.ytimg.com/vi/G3dFpQzu54w/hqdefault.jpg","https://www.youtube.com/watch?v=G3dFpQzu54w","jmTime","1","Favorite","Stones","","","","LYRICS","","Daily - Thr" ] 
+, [ "Stones","G3dFpQzu54w","Stones - Jumpin Jack Flash - Official Lyric Video","Abkco","https://i.ytimg.com/vi/G3dFpQzu54w/hqdefault.jpg","https://www.youtube.com/watch?v=G3dFpQzu54w","jmTime","1","Favorite","Stones","","","","LYRICS","Dec","Daily - Thr" ] 
 , [ "Sugarloaf","YG8FFJQYoTM","Sugarloaf - Green Eyed Lady","Sugarloaf - Topic","https://i.ytimg.com/vi/YG8FFJQYoTM/hqdefault.jpg","https://www.youtube.com/watch?v=YG8FFJQYoTM","jmTime","1","Favorite","Sugarloaf","","","","","","" ] 
 , [ "Supremes","D6QF4sB40gU","Supremes - Baby Love -Lyric Video","Supremes","https://i.ytimg.com/vi/D6QF4sB40gU/hqdefault.jpg","https://www.youtube.com/watch?v=D6QF4sB40gU","jmTime","1","Favorite","","","","LYRICS","","GOOD","Daily - Mon" ] 
 , [ "Surfaris","a9alKoLrgEc","Surfaris - Wipe Out - Hit Version / Extended Ending","Surfaris - Topic","https://i.ytimg.com/vi/a9alKoLrgEc/hqdefault.jpg","https://www.youtube.com/watch?v=a9alKoLrgEc","jmTime","1","Favorite","Surfaris","","","","","","Daily - Wed" ] 
@@ -415,7 +409,7 @@ REMOVE 1ST COMMA */
 , [ "Tommy_James","TZLInDZv-Mc","Tommy James - Draggin the Line - Dick Clark Show 1972","Tommy James","https://i.ytimg.com/vi/TZLInDZv-Mc/hqdefault.jpg","https://www.youtube.com/watch?v=TZLInDZv-Mc","jmTime","6","Tommy_James","","","","","","","" ] 
 , [ "Toto","htgr3pvBr-I","Toto - Hold The Line - Official","Toto","https://i.ytimg.com/vi/htgr3pvBr-I/hqdefault.jpg","https://www.youtube.com/watch?v=htgr3pvBr-I","jmTime","6","Toto","","","","","","","" ] 
 , [ "Toto","qmOLtTGvsbM","Toto - Rosanna - Official HD","Toto","https://i.ytimg.com/vi/qmOLtTGvsbM/hqdefault.jpg","https://www.youtube.com/watch?v=qmOLtTGvsbM","jmTime","6","Toto","","","","","","","" ] 
-, [ "Van_Morrison","7kfYOGndVfU","Moondance - 2013 Remaster","Van Morrison - Topic","https://i.ytimg.com/vi/7kfYOGndVfU/hqdefault.jpg","https://www.youtube.com/watch?v=7kfYOGndVfU","jmTime","6","Van_Morrison","","","","","","","" ] 
+, [ "Van_Morrison","7kfYOGndVfU","Moondance - 2013 Remaster","Van Morrison - Topic","https://i.ytimg.com/vi/7kfYOGndVfU/hqdefault.jpg","https://www.youtube.com/watch?v=7kfYOGndVfU","jmTime","6","Van_Morrison","Dec","","","","","","" ] 
 , [ "Van_Morrison","QTIGhUgJJ14","Song by Van Morrison - Dancing in The Moonlight","Elizabeth Weiner","https://i.ytimg.com/vi/QTIGhUgJJ14/hqdefault.jpg","https://www.youtube.com/watch?v=QTIGhUgJJ14","jmTime","6","Van_Morrison","","","","","","","" ] 
 , [ "Van_Morrison","slfz5jscr4M","Van Morrison Greatest Hits Full Album 2022 - Best Songs of Van Morrison","Fidgatube","https://i.ytimg.com/vi/slfz5jscr4M/hqdefault.jpg","https://www.youtube.com/watch?v=slfz5jscr4M","jmTime","6","Van_Morrison","","","","","","","" ] 
 , [ "Wilburys","1o4s1KVJaVA","The Traveling Wilburys - Handle With Care - Official","OfficialWilbury","https://i.ytimg.com/vi/1o4s1KVJaVA/hqdefault.jpg","https://www.youtube.com/watch?v=1o4s1KVJaVA","jmTime","6","Wilburys","","","","","","","" ] 
@@ -517,6 +511,16 @@ REMOVE 1ST COMMA */
 , [ "Dreher_Spiritual","tj3E8PZeTWw","Slice of Heaven","Dennis John Dreher","https://i.ytimg.com/vi/tj3E8PZeTWw/hqdefault.jpg","https://www.youtube.com/watch?v=tj3E8PZeTWw","jmTime","9","","","","","","","","" ] 
 , [ "Dreher_Spiritual","x8v0AQHXru4","the last embrace","Dennis John Dreher","https://i.ytimg.com/vi/x8v0AQHXru4/hqdefault.jpg","https://www.youtube.com/watch?v=x8v0AQHXru4","jmTime","9","","","","","","","","" ] 
 , [ "Dreher_Spiritual","fjwEJvGXmNA","The Other Side","Dennis John Dreher","https://i.ytimg.com/vi/fjwEJvGXmNA/hqdefault.jpg","https://www.youtube.com/watch?v=fjwEJvGXmNA","jmTime","9","","","","","","","","" ] 
+
+, ["NEW","qx8ADd8UeKA","Penetration","THE PYRAMIDS - Topic - jmCords C G D GM - Tune E A D G B EKey F#m","https://i.ytimg.com/vi/qx8ADd8UeKA/hqdefault.jpg","https://www.youtube.com/watch?v=qx8ADd8UeKA","jmTime","1","","","","Today","Dec","","",""] 
+, ["NEW","jWhgeAW0wLs","Ninety Nine","Sonny Boy Williamson II - Topic -  jmCords Bb maj F7 Fmaj C 7","https://i.ytimg.com/vi/jWhgeAW0wLs/hqdefault.jpg","https://www.youtube.com/watch?v=jWhgeAW0wLs","jmTime","1","","","","Today","Dec","","",""] 
+, ["NEW","DG_4foWpcvE","Say What!","Stevie Ray Vaughan - Topic","https://i.ytimg.com/vi/DG_4foWpcvE/hqdefault.jpg","https://www.youtube.com/watch?v=DG_4foWpcvE","jmTime","1","","","","Today","Dec","","",""]  
+, ["NEW","f8gRSDR5c1k","Dinos Song Studio Outtake from the 1967 sessions - jmCords A E G D - B F# G#m - E D B G E","Quicksilver Messenger Service - Topic","https://i.ytimg.com/vi/f8gRSDR5c1k/hqdefault.jpg","https://www.youtube.com/watch?v=f8gRSDR5c1k","jmTime","1","","","","Today","Dec","","",""] 
+, ["NEW","5Ra1DEd1ueA","Rockin Pneumonia And Boogie Woogie Flu","Johnny Rivers - Topic  - jmCords C C7 C C7 C G7 G C7 C 3x - G7 G C C7 C G7 C C7 C C7 C G7 G C C7 C","https://i.ytimg.com/vi/5Ra1DEd1ueA/hqdefault.jpg","https://www.youtube.com/watch?v=5Ra1DEd1ueA","jmTime","1","","","","Today","Dec","","",""] 
+, ["NEW","rm0MlDK1Vro","Dinos Song","Quicksilver Messenger Service - Topic","https://i.ytimg.com/vi/rm0MlDK1Vro/hqdefault.jpg","https://www.youtube.com/watch?v=rm0MlDK1Vro","jmTime","1","","","","Today","Dec","","",""] 
+, ["NEW","uOmESUrhsDk","Pyramids - Pyramids Play the Original Penetration! Full Album","The Surf Music Archives","https://i.ytimg.com/vi/uOmESUrhsDk/hqdefault.jpg","https://www.youtube.com/watch?v=uOmESUrhsDk","jmTime","1","","","","Today","Dec","","",""] 
+, ["NEW","bERUjrIQ6fw","American Girl","Tom Petty And The Heartbreakers - Topic - jmCords D E7 G A A7 Em Bm ","https://i.ytimg.com/vi/bERUjrIQ6fw/hqdefault.jpg","https://www.youtube.com/watch?v=bERUjrIQ6fw","jmTime","1","","","","Today","Dec","","",""] 
+
 
 /*
 not avail ck w dennis

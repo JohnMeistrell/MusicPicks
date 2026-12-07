@@ -245,6 +245,8 @@
                    <button class="btn border border-light btn-primary btn-Sprit"      type= "button"  data-toggle = "collapse" aria-expanded = "false" data-dismiss="modal" data-target = ".multi-collapse-Sprit"    aria-controls = "multi-collapse-Sprit"   data-dismiss="modal"  >Sprit</button>
                    <button class="btn border border-light btn-primary btn-Top10"      type= "button"  data-toggle = "collapse" aria-expanded = "false" data-dismiss="modal" data-target = ".multi-collapse-Top10"    aria-controls = "multi-collapse-Top10"   data-dismiss="modal"  >Top10</button>
                    <button class="btn border border-light btn-primary btn-Love"       type= "button"  data-toggle = "collapse" aria-expanded = "false" data-dismiss="modal" data-target = ".multi-collapse-Love"     aria-controls = "multi-collapse-Love"    data-dismiss="modal"  >Love</button>
+                   <button class="btn border border-light btn-primary btn-Today"      type= "button"  data-toggle = "collapse" aria-expanded = "false" data-dismiss="modal" data-target = ".multi-collapse-Today"    aria-controls = "multi-collapse-Today"   data-dismiss="modal"  >Today</button>
+
 
                    <br>
                    <button class="btn border border-light btn-primary btn-Mon"        type= "button"  data-toggle = "collapse" aria-expanded = "false" data-dismiss="modal" data-target = ".multi-collapse-Mon"      aria-controls = "multi-collapse-Mon"     data-dismiss="modal"  >Mon</button>
@@ -255,7 +257,9 @@
                    <button class="btn border border-light btn-primary btn-Sat"        type= "button"  data-toggle = "collapse" aria-expanded = "false" data-dismiss="modal" data-target = ".multi-collapse-Sat"      aria-controls = "multi-collapse-Sat"     data-dismiss="modal"  >Sat</button>
                    <button class="btn border border-light btn-primary btn-Sun"        type= "button"  data-toggle = "collapse" aria-expanded = "false" data-dismiss="modal" data-target = ".multi-collapse-Sun"      aria-controls = "multi-collapse-Sun"     data-dismiss="modal"  >Sun</button>
 
-
+                   <br>
+                   <button class="btn border border-light btn-primary btn-Dec"        type= "button"  data-toggle = "collapse" aria-expanded = "false" data-dismiss="modal" data-target = ".multi-collapse-Dec"      aria-controls = "multi-collapse-Dec"     data-dismiss="modal"  >Dec</button>
+                   <button class="btn border border-light btn-primary btn-Jan"        type= "button"  data-toggle = "collapse" aria-expanded = "false" data-dismiss="modal" data-target = ".multi-collapse-Jan"      aria-controls = "multi-collapse-Jan"     data-dismiss="modal"  >Jan</button>
 
                  </div>
               </div></div>
@@ -386,7 +390,7 @@
 
               <div class="card card-body sticky-top  BUTTONS" style="background-color:#feeb10; padding:5px;">
               <div class="dropdown">
-                  <span class="text-nowrap bd-highlight font-weight-bolder">v1027</span>
+                  <span class="text-nowrap bd-highlight font-weight-bolder">v1207</span>
                   <button class="btn border border-light btn-primary btn-all"                  type= "button">All</button>
                   <button class="btn border border-light btn-primary btn-Favorite"             type= "button"  data-toggle = "collapse" aria-expanded = "false" data-dismiss="modal" data-target = ".multi-collapse-Favorite"             aria-controls = "multi-collapse-Favorite"       >Favorites</button>
                   <button class="btn border border-light btn-primary btn-Theory"               type= "button"  data-toggle = "collapse" aria-expanded = "false" data-dismiss="modal" data-target = ".multi-collapse-Theory"            aria-controls = "multi-collapse-Theory"      >Theory</button>
@@ -1822,7 +1826,6 @@ console.log("Text:", selectedText);
 </script>
 
 
-/* -------------------------------------------------------------------------------------------------------------------------------------------*/
 <script type="text/javascript">    
 /* -------------------------------------------------------------------------------------------------------------------------------------------*/
 function nextLot(forWhat,plussMinus) {
@@ -2140,7 +2143,8 @@ $(document).ready(function(){
    $(".btn-Energy"             ).click(function(){  $(".collapse").removeClass("show"); $('#curTag').text("Energy"             ); $(".myCol").removeClass("collapse"); $(".myCol:not(.Energy              )").addClass("collapse");    });
    $(".btn-Sprit"              ).click(function(){  $(".collapse").removeClass("show"); $('#curTag').text("Sprit"              ); $(".myCol").removeClass("collapse"); $(".myCol:not(.Sprit               )").addClass("collapse");    });
    $(".btn-Top10"              ).click(function(){  $(".collapse").removeClass("show"); $('#curTag').text("Top10"              ); $(".myCol").removeClass("collapse"); $(".myCol:not(.Top10               )").addClass("collapse");    });
-   $(".btn-Love"               ).click(function(){  $(".collapse").removeClass("show"); $('#curTag').text("Love"               ); $(".myCol").removeClass("collapse"); $(".myCol:not(.Love                )").addClass("collapse");    });
+   $(".btn-Love"               ).click(function(){  $(".collapse").removeClass("show"); $('#curTag').text("Love"               ); $(".myCol").removeClass("collapse"); $(".myCol:not(.Today                )").addClass("collapse");    });
+   $(".btn-Today"               ).click(function(){  $(".collapse").removeClass("show"); $('#curTag').text("Today"               ); $(".myCol").removeClass("collapse"); $(".myCol:not(.Today                )").addClass("collapse");    });
 
    $(".btn-NEW"                ).click(function(){  $(".collapse").removeClass("show"); $('#curTag').text("NEW"                ); $(".myCol").removeClass("collapse"); $(".myCol:not(.NEW                 )").addClass("collapse");    });
 
@@ -2156,6 +2160,9 @@ $(document).ready(function(){
    $(".btn-Fri"                ).click(function(){  $(".collapse").removeClass("show"); $('#curTag').text("Fri"                ); $(".myCol").removeClass("collapse"); $(".myCol:not(.Fri                 )").addClass("collapse");    });
    $(".btn-Sat"                ).click(function(){  $(".collapse").removeClass("show"); $('#curTag').text("Sat"                ); $(".myCol").removeClass("collapse"); $(".myCol:not(.Sat                 )").addClass("collapse");    });
    $(".btn-Sun"                ).click(function(){  $(".collapse").removeClass("show"); $('#curTag').text("Sun"                ); $(".myCol").removeClass("collapse"); $(".myCol:not(.Sun                 )").addClass("collapse");    });
+
+   $(".btn-Dec"                ).click(function(){  $(".collapse").removeClass("show"); $('#curTag').text("Dec"                ); $(".myCol").removeClass("collapse"); $(".myCol:not(.Dec                 )").addClass("collapse");    });
+   $(".btn-Jan"                ).click(function(){  $(".collapse").removeClass("show"); $('#curTag').text("Jan"                ); $(".myCol").removeClass("collapse"); $(".myCol:not(.Jan                 )").addClass("collapse");    });
 
 
    $(".btn-AshleeYoung"        ).click(function(){  $(".collapse").removeClass("show"); $("#curTag").text("Ashleeyoung"        ); $(".myCol").removeClass("collapse"); $(".myCol:not(.Ashleeyoung         )").addClass("collapse");    }); 
